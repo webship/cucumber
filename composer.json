@@ -22,6 +22,12 @@
       "url": "https://packages.drupal.org/8"
     }
   },
+  "funding": [
+    {
+      "type": "other",
+      "url": "https://webship.co/sponsor"
+    }
+  ],
   "require": {
     "composer/installers": "~2",
     "drupal/core-composer-scaffold": "^11.4 || ^12",

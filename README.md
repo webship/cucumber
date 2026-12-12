@@ -168,3 +168,7 @@ ddev exec 'cd web/profiles/contrib/cucumber/scripts && CUCUMBER_TESTER_PASS="<pa
 ```
 
 `bash add-testing-users.sh --help` lists every variable.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.
